@@ -2,21 +2,21 @@
   "source": {
     "repository": "https://github.com/rolux/gtadb.org",
     "preferredSource": "https://map.gtadb.org",
-    "revision": "c47b7afd83b5578cfd4a8ecda4cb38684eeab658",
+    "revision": "7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1",
     "path": "map/data/6/landmarks.json",
     "rawUrl": "https://github.com/rolux/gtadb.org",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sha256": "6747e81f901e191dcd905f3e24f243ae4a9e73fadcb0651aef1af1aaaa9fede1",
+    "sha256": "7c43597876c36ff6a64d40ccbbd0d61bcf567e2ad616295568ec50be79e5fb53",
     "presentation": "transformed presentation · deterministic, pixel-aligned transform · community placement APPROXIMATE · approximate visualization scale",
-    "attribution": "GTADB / Map GTA community reconstruction · preferred source https://map.gtadb.org · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · pinned revision c47b7afd83b5578cfd4a8ecda4cb38684eeab658 · transformed presentation · deterministic, pixel-aligned transform · community placement APPROXIMATE · approximate visualization scale · not an official Rockstar map"
+    "attribution": "GTADB / Map GTA community reconstruction · preferred source https://map.gtadb.org · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · pinned revision 7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1 · transformed presentation · deterministic, pixel-aligned transform · community placement APPROXIMATE · approximate visualization scale · not an official Rockstar map"
   },
   "counts": {
-    "recordCount": 5723,
-    "positionedCount": 5629,
+    "recordCount": 5742,
+    "positionedCount": 5648,
     "unpositionedCount": 94,
-    "knownNameCount": 1894,
-    "unknownNameCount": 3829
+    "knownNameCount": 1899,
+    "unknownNameCount": 3843
   },
   "landmarks": [
     {
@@ -8026,8 +8026,8 @@
       "id": "L204",
       "inGameAddress": "Kensinger Tower, Downtown, Vice City",
       "inGameCoordinates": [
-        -744.4065440734319,
-        257.9964669576324
+        -744.0332876878413,
+        264.3494830190106
       ],
       "inGamePhotoSize": [
         343,
@@ -8048,7 +8048,7 @@
       ],
       "color": "1c219f",
       "editedAt": [
-        1795218594,
+        1796414215,
         1754335716,
         1754335688
       ],
@@ -15587,7 +15587,7 @@
     },
     {
       "id": "L393",
-      "inGameAddress": "Bitehouse, Watson Bay",
+      "inGameAddress": "Bitehouse, Longship Dr, Watson Bay",
       "inGameCoordinates": [
         -5255.0775,
         -3389.639
@@ -15611,7 +15611,7 @@
       ],
       "color": "b52472",
       "editedAt": [
-        1795706320,
+        1796302181,
         1753691071,
         1753694025
       ],
@@ -15628,10 +15628,10 @@
     },
     {
       "id": "L394",
-      "inGameAddress": "?, Watson Bay",
+      "inGameAddress": "?, Longship Dr, Watson Bay",
       "inGameCoordinates": [
-        -5217.9705234444455,
-        -3403.4367382124574
+        -5216.739417212568,
+        -3400.3588847775454
       ],
       "inGamePhotoSize": [
         2240,
@@ -15651,7 +15651,7 @@
       ],
       "color": "052338",
       "editedAt": [
-        1788850251,
+        1796302186,
         1753691021,
         1753982870
       ],
@@ -15668,10 +15668,10 @@
     },
     {
       "id": "L395",
-      "inGameAddress": "?, Watson Bay",
+      "inGameAddress": "?, Longship Dr, Watson Bay",
       "inGameCoordinates": [
-        -5253.865384977818,
-        -3434.9397595278806
+        -5248.633136598577,
+        -3425.706301531697
       ],
       "inGamePhotoSize": [
         2808,
@@ -15692,7 +15692,7 @@
       ],
       "color": "091f08",
       "editedAt": [
-        1791754097,
+        1796302176,
         1753691122,
         1753694159
       ],
@@ -15709,10 +15709,10 @@
     },
     {
       "id": "L396",
-      "inGameAddress": "?, Watson Bay",
+      "inGameAddress": "?, Longship Dr, Watson Bay",
       "inGameCoordinates": [
-        -5204.714392617541,
-        -3513.2433502629165
+        -5202.867805321307,
+        -3506.77993122539
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "490 Dock St, Cedar Key, FL 32625, USA",
@@ -15730,7 +15730,7 @@
       ],
       "color": "572a18",
       "editedAt": [
-        1791754104,
+        1796302159,
         1754643213,
         1753695017
       ],
@@ -17307,8 +17307,8 @@
       "id": "L437",
       "inGameAddress": "Palaestra Tower, Catalan Blvd, Bayside, Vice City",
       "inGameCoordinates": [
-        -452.2276523870347,
-        677.9855590650997
+        -464.9270768372691,
+        687.4420089129799
       ],
       "inGamePhotoSize": [
         397,
@@ -17328,7 +17328,7 @@
       ],
       "color": "47a631",
       "editedAt": [
-        1790151028,
+        1796313247,
         1754392755,
         1754393769
       ],
@@ -21824,8 +21824,8 @@
       "id": "L551",
       "inGameAddress": "J.C. Anglin United States Courthouse, Crosstown, Vice City",
       "inGameCoordinates": [
-        -688.8566600254117,
-        778.1524748669473
+        -705.1248434627538,
+        778.1524016187026
       ],
       "inGamePhotoSize": [
         166,
@@ -21846,7 +21846,7 @@
       ],
       "color": "429590",
       "editedAt": [
-        1795010238,
+        1796408028,
         1754334484,
         1754334529
       ],
@@ -24656,8 +24656,8 @@
         -3354.9074417839765
       ],
       "inGamePhotoSize": [
-        1132,
-        462
+        3840,
+        2160
       ],
       "realWorldAddress": "510 3rd St, Cedar Key, FL 32625, USA",
       "realWorldCoordinates": [
@@ -24671,8 +24671,8 @@
       "tags": [],
       "color": "7e178a",
       "editedAt": [
-        1788094628,
-        1753698817,
+        1796373843,
+        1796373843,
         1753698827
       ],
       "confidence": "UNKNOWN",
@@ -24839,8 +24839,8 @@
       "id": "L628",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        240.95033354159432,
-        477.9931449526487
+        265.0394621950377,
+        473.71969888853243
       ],
       "inGamePhotoSize": [
         354,
@@ -24855,7 +24855,7 @@
       "tags": [],
       "color": "b04a19",
       "editedAt": [
-        1788637830,
+        1796313260,
         1788637830,
         0
       ],
@@ -28478,10 +28478,10 @@
     },
     {
       "id": "L724",
-      "inGameAddress": "Captain's Pier, Watson Bay",
+      "inGameAddress": "Captain's Pier, Longship Dr, Watson Bay",
       "inGameCoordinates": [
-        -5238.8595000000005,
-        -3458.178
+        -5236.704886163782,
+        -3447.4055296030047
       ],
       "inGamePhotoSize": [
         674,
@@ -28501,7 +28501,7 @@
       ],
       "color": "2f9051",
       "editedAt": [
-        1795706477,
+        1796302170,
         1754643094,
         1754643175
       ],
@@ -28518,7 +28518,7 @@
     },
     {
       "id": "L725",
-      "inGameAddress": "?, Watson Bay",
+      "inGameAddress": "?, Longship Dr, Watson Bay",
       "inGameCoordinates": [
         -5226.8595000000005,
         -3481.9565
@@ -28537,11 +28537,12 @@
         2148
       ],
       "tags": [
+        "#ice",
         "enterable"
       ],
       "color": "7ca2ba",
       "editedAt": [
-        1791754141,
+        1796302164,
         1754643200,
         1753694450
       ],
@@ -30521,8 +30522,8 @@
       "id": "L779",
       "inGameAddress": "The Beat, Watson Bay",
       "inGameCoordinates": [
-        -5053.6955,
-        -3365.737
+        -5049.6931264183795,
+        -3363.8902327515457
       ],
       "inGamePhotoSize": [
         3840,
@@ -30534,7 +30535,7 @@
       "tags": [],
       "color": "4a9c5f",
       "editedAt": [
-        1796230786,
+        1796302192,
         1796211823,
         0
       ],
@@ -30592,10 +30593,10 @@
     },
     {
       "id": "L781",
-      "inGameAddress": "?, Watson Bay",
+      "inGameAddress": "?, Longship Dr, Watson Bay",
       "inGameCoordinates": [
-        -5157.526328681838,
-        -3494.031966124859
+        -5159.68049044558,
+        -3494.6476186040827
       ],
       "inGamePhotoSize": [
         708,
@@ -30615,7 +30616,7 @@
       ],
       "color": "552642",
       "editedAt": [
-        1788850270,
+        1796302145,
         1753694881,
         1753694855
       ],
@@ -30632,7 +30633,7 @@
     },
     {
       "id": "L782",
-      "inGameAddress": "?, Watson Bay",
+      "inGameAddress": "?, Longship Dr, Watson Bay",
       "inGameCoordinates": [
         -5180.0225,
         -3473.2112500000003
@@ -30653,7 +30654,7 @@
       "tags": [],
       "color": "9eb2ab",
       "editedAt": [
-        1795708910,
+        1796302150,
         1753694763,
         1753694735
       ],
@@ -31950,8 +31951,8 @@
       "id": "L818",
       "inGameAddress": "Still Waters, Capri",
       "inGameCoordinates": [
-        -6625.861,
-        251.19150000000002
+        -6616.573292417402,
+        245.22063778236338
       ],
       "inGamePhotoSize": [
         2560,
@@ -31971,7 +31972,7 @@
       ],
       "color": "4b0230",
       "editedAt": [
-        1795476374,
+        1796424720,
         1795476374,
         1788669999
       ],
@@ -32643,8 +32644,8 @@
       "id": "L836",
       "inGameAddress": "Watson Island Sea Port, Vice-Dale County",
       "inGameCoordinates": [
-        182.3569558065915,
-        181.4066454501958
+        193.62374985275153,
+        155.37709023296946
       ],
       "inGamePhotoSize": [
         852,
@@ -32664,7 +32665,7 @@
       ],
       "color": "5a95ab",
       "editedAt": [
-        1793556090,
+        1796313306,
         1753790568,
         1753996330
       ],
@@ -32683,8 +32684,8 @@
       "id": "L837",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        123.07896127839717,
-        364.93010791002627
+        119.0106019986138,
+        356.7933370078413
       ],
       "inGamePhotoSize": [
         620,
@@ -32702,7 +32703,7 @@
       "tags": [],
       "color": "9b7b84",
       "editedAt": [
-        1788616913,
+        1796313313,
         1753790404,
         1753996273
       ],
@@ -32721,8 +32722,8 @@
       "id": "L838",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        439.635,
-        240.25199999999995
+        430.7010996750656,
+        258.12309240609073
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "Watson Island Marina, 1050 MacArthur Cswy, Miami, FL 33132, USA",
@@ -32739,7 +32740,7 @@
       ],
       "color": "213647",
       "editedAt": [
-        1790949656,
+        1796313294,
         0,
         1754046835
       ],
@@ -32758,8 +32759,8 @@
       "id": "L839",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        166.496382543942,
-        537.1629875095168
+        116.37843846707511,
+        575.236524521514
       ],
       "inGamePhotoSize": [
         602,
@@ -32777,7 +32778,7 @@
       "tags": [],
       "color": "8aa672",
       "editedAt": [
-        1788948979,
+        1796313255,
         1753790309,
         1753996550
       ],
@@ -32796,8 +32797,8 @@
       "id": "L840",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        328.489284435042,
-        368.9289194397709
+        362.28955075695364,
+        393.79326827648913
       ],
       "inGamePhotoSize": [
         149,
@@ -32815,7 +32816,7 @@
       "tags": [],
       "color": "206385",
       "editedAt": [
-        1788616920,
+        1796313286,
         1753996358,
         1753996363
       ],
@@ -38496,8 +38497,8 @@
       "id": "L1005",
       "inGameAddress": "?, Catalan Key",
       "inGameCoordinates": [
-        -413.6288527512652,
-        -2752.479373673971
+        -397.3187932432845,
+        -2795.5427731279806
       ],
       "inGamePhotoSize": [
         768,
@@ -38515,7 +38516,7 @@
       ],
       "color": "aa76be",
       "editedAt": [
-        1785950269,
+        1796302377,
         1768387453,
         0
       ],
@@ -40481,8 +40482,8 @@
       "id": "L1060",
       "inGameAddress": "Cospace, Bayside, Vice City",
       "inGameCoordinates": [
-        -503.0909999999999,
-        815.3160000000001
+        -517.091,
+        812.316
       ],
       "inGamePhotoSize": [
         2112,
@@ -40500,7 +40501,7 @@
       "tags": [],
       "color": "72476a",
       "editedAt": [
-        1788550141,
+        1796313236,
         1756342118,
         1756369757
       ],
@@ -40745,7 +40746,7 @@
     },
     {
       "id": "L1067",
-      "inGameAddress": "?, Belpoint",
+      "inGameAddress": "Belpoint Lighthouse, Belpoint",
       "inGameCoordinates": [
         -7977.2294999999995,
         -500.74125
@@ -40762,13 +40763,13 @@
       ],
       "color": "998a3c",
       "editedAt": [
-        1795539173,
+        1796423356,
         0,
         1790374056
       ],
-      "confidence": "UNKNOWN",
+      "confidence": "SUPPORTED",
       "evidence": {
-        "name": "UNKNOWN",
+        "name": "KNOWN",
         "placement": "APPROXIMATE",
         "tagSignals": {
           "levelTags": [],
@@ -47818,7 +47819,7 @@
     },
     {
       "id": "L1264",
-      "inGameAddress": "?, Peacock Bay, Vice City",
+      "inGameAddress": "?, Emory Ave, Peacock Bay, Vice City",
       "inGameCoordinates": [
         -1476.431090645986,
         -2512.125920833588
@@ -47842,7 +47843,7 @@
       ],
       "color": "711b81",
       "editedAt": [
-        1795535933,
+        1796409036,
         1787740036,
         1788798745
       ],
@@ -51383,36 +51384,27 @@
     },
     {
       "id": "L1362",
-      "inGameAddress": "Lighthouse, Catalan Key",
+      "inGameAddress": "?, Mariana County",
       "inGameCoordinates": [
-        -398.41236097670935,
-        -2851.195090672717
+        -523.12400087489,
+        -3006.091605163918
       ],
-      "inGamePhotoSize": [
-        1130,
-        800
-      ],
-      "realWorldAddress": "Cape Florida Light, 1200 Crandon Blvd, Key Biscayne, FL 33149, USA",
-      "realWorldCoordinates": [
-        25.6665986,
-        -80.1559585
-      ],
-      "realWorldPhotoSize": [
-        1536,
-        960
-      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
       "tags": [
         "landmark"
       ],
-      "color": "1b442a",
+      "color": "2fbc75",
       "editedAt": [
-        1787664285,
-        1768489709,
-        1768489770
+        1796302536,
+        1796302535,
+        1796302536
       ],
-      "confidence": "SUPPORTED",
+      "confidence": "UNKNOWN",
       "evidence": {
-        "name": "KNOWN",
+        "name": "UNKNOWN",
         "placement": "APPROXIMATE",
         "tagSignals": {
           "levelTags": [],
@@ -51423,24 +51415,21 @@
     },
     {
       "id": "L1363",
-      "inGameAddress": "?, Catalan Key",
+      "inGameAddress": "?, Mariana County",
       "inGameCoordinates": [
-        -424.4468556395186,
-        -2829.754417717377
+        -797.806572740003,
+        -3584.1466999754207
       ],
       "inGamePhotoSize": null,
-      "realWorldAddress": "Lighthouse Keepers Cottage, Cape Florida Park Blvd, Key Biscayne, FL 33149, USA",
-      "realWorldCoordinates": [
-        25.6664274,
-        -80.1563456
-      ],
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [
-        "unconfirmed"
+        "natural"
       ],
-      "color": "607f69",
+      "color": "2fbc75",
       "editedAt": [
-        1787664281,
+        1796302549,
         0,
         0
       ],
@@ -51450,7 +51439,7 @@
         "placement": "APPROXIMATE",
         "tagSignals": {
           "levelTags": [],
-          "unconfirmed": true,
+          "unconfirmed": false,
           "demolished": false
         }
       }
@@ -55364,8 +55353,8 @@
       "id": "L1476",
       "inGameAddress": "The Savannah, Vice-Dale County",
       "inGameCoordinates": [
-        465.7436943713187,
-        199.5783560614774
+        445.153434874449,
+        197.63579605669324
       ],
       "inGamePhotoSize": [
         1658,
@@ -55383,7 +55372,7 @@
       "tags": [],
       "color": "0f2a45",
       "editedAt": [
-        1795649369,
+        1796313292,
         1781859027,
         1782295216
       ],
@@ -57706,8 +57695,8 @@
       "id": "L1540",
       "inGameAddress": "Big House, Crosstown, Vice City",
       "inGameCoordinates": [
-        -613.1534521311274,
-        714.1035407718903
+        -624.1535,
+        718.1035
       ],
       "inGamePhotoSize": [
         121,
@@ -57727,7 +57716,7 @@
       ],
       "color": "0a6346",
       "editedAt": [
-        1788898329,
+        1796313239,
         1787822983,
         1787822996
       ],
@@ -68008,10 +67997,10 @@
     },
     {
       "id": "L1807",
-      "inGameAddress": "?, Vice Beach",
+      "inGameAddress": "The Tempest, Oleander Blvd & Bonita Ct, Washington Island, Vice Beach",
       "inGameCoordinates": [
-        1478.535565391679,
-        2179.901568411856
+        1477.536,
+        2186.4015
       ],
       "inGamePhotoSize": [
         168,
@@ -68026,16 +68015,18 @@
         1584,
         999
       ],
-      "tags": [],
+      "tags": [
+        "//not-on-the-map"
+      ],
       "color": "19a548",
       "editedAt": [
-        1788329633,
+        1796414492,
         1788083742,
         1788083772
       ],
-      "confidence": "UNKNOWN",
+      "confidence": "SUPPORTED",
       "evidence": {
-        "name": "UNKNOWN",
+        "name": "KNOWN",
         "placement": "APPROXIMATE",
         "tagSignals": {
           "levelTags": [],
@@ -69651,8 +69642,8 @@
       "id": "L1854",
       "inGameAddress": "?, Lummox County",
       "inGameCoordinates": [
-        -2643.412,
-        8896.53
+        -2607.3738202834224,
+        8915.609241322822
       ],
       "inGamePhotoSize": [
         818,
@@ -69673,7 +69664,7 @@
       ],
       "color": "516872",
       "editedAt": [
-        1789326986,
+        1796430816,
         1789321414,
         1789321420
       ],
@@ -74491,8 +74482,8 @@
       "id": "L1984",
       "inGameAddress": "Port, Millport",
       "inGameCoordinates": [
-        -762.267,
-        6976.01
+        -787.5018224841946,
+        6949.408889324047
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "315 N 2nd St, Fernandina Beach, FL 32034, USA",
@@ -74507,7 +74498,7 @@
       ],
       "color": "3769be",
       "editedAt": [
-        1791483862,
+        1796302348,
         0,
         0
       ],
@@ -75972,8 +75963,8 @@
       "id": "L2026",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        8.856292694899366,
-        -1757.5650906127198
+        0.26159404896588967,
+        -1754.0260995781819
       ],
       "inGamePhotoSize": [
         4508,
@@ -75994,7 +75985,7 @@
       ],
       "color": "599f45",
       "editedAt": [
-        1791637452,
+        1796302465,
         1788372495,
         1788531479
       ],
@@ -76015,8 +76006,8 @@
       "id": "L2027",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        82.8227037632139,
-        -1751.5479412905183
+        73.21748062248861,
+        -1744.4699540500765
       ],
       "inGamePhotoSize": [
         388,
@@ -76034,7 +76025,7 @@
       ],
       "color": "9b6f8a",
       "editedAt": [
-        1791492173,
+        1796302461,
         1788372434,
         0
       ],
@@ -82501,8 +82492,8 @@
       "id": "L2210",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        -0.6578860210794346,
-        -1612.5282428510307
+        -9.25258866778421,
+        -1605.1974054659008
       ],
       "inGamePhotoSize": [
         2581,
@@ -82523,7 +82514,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791492165,
+        1796302474,
         1789870000,
         1789325786
       ],
@@ -82542,8 +82533,8 @@
       "id": "L2211",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        102.44811764580402,
-        -1614.4118661796729
+        74.89346519649968,
+        -1621.2370581364248
       ],
       "inGamePhotoSize": [
         2880,
@@ -82565,7 +82556,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791637439,
+        1796302457,
         1789869966,
         1788530734
       ],
@@ -82584,8 +82575,8 @@
       "id": "L2212",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        189.485,
-        -1648.6815000000001
+        181.14300023170986,
+        -1645.9008859946725
       ],
       "inGamePhotoSize": [
         1098,
@@ -82607,7 +82598,7 @@
       ],
       "color": "290d69",
       "editedAt": [
-        1791492206,
+        1796302451,
         1789870170,
         1788531065
       ],
@@ -82626,8 +82617,8 @@
       "id": "L2213",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        170.86,
-        -1624.137
+        161.25363880136476,
+        -1620.8508571316825
       ],
       "inGamePhotoSize": [
         1600,
@@ -82648,7 +82639,7 @@
       ],
       "color": "92342b",
       "editedAt": [
-        1791492211,
+        1796302453,
         1789870053,
         1788531073
       ],
@@ -82701,8 +82692,8 @@
       "id": "L2215",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        148.13049462365063,
-        -1699.7905376344456
+        138.7782559242423,
+        -1693.4707884263423
       ],
       "inGamePhotoSize": [
         2304,
@@ -82723,7 +82714,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791492190,
+        1796302446,
         1789869700,
         1788530968
       ],
@@ -82742,8 +82733,8 @@
       "id": "L2216",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        -32.79600000000005,
-        -1694.545
+        -41.89636965796751,
+        -1688.983741977422
       ],
       "inGamePhotoSize": [
         1773,
@@ -82765,7 +82756,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791492160,
+        1796302470,
         1789869481,
         1788530168
       ],
@@ -82784,8 +82775,8 @@
       "id": "L2217",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        174.954,
-        -1811.795
+        164.84300386607975,
+        -1808.0031118818124
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "Miami Seaquarium, 4400 Rickenbacker Cswy, Key Biscayne, FL 33149, USA",
@@ -82802,7 +82793,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791492199,
+        1796302441,
         0,
         1788530923
       ],
@@ -82821,8 +82812,8 @@
       "id": "L2218",
       "inGameAddress": "?, Catalan Key",
       "inGameCoordinates": [
-        126.70400000000001,
-        -1897.545
+        116.98296577577457,
+        -1896.0283838412379
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -82831,7 +82822,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1788529124,
+        1796302486,
         0,
         0
       ],
@@ -82850,8 +82841,8 @@
       "id": "L2219",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        21.42365076006365,
-        -1802.3410902420153
+        16.11519473661326,
+        -1791.9779234167943
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "Miami Seaquarium, 4400 Rickenbacker Cswy, Key Biscayne, FL 33149, USA",
@@ -82868,7 +82859,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791492185,
+        1796302463,
         0,
         1788530682
       ],
@@ -82887,8 +82878,8 @@
       "id": "L2220",
       "inGameAddress": "Vice City Oceanarium, Catalan Key",
       "inGameCoordinates": [
-        174.765,
-        -1665.403
+        165.15921371365297,
+        -1662.1167319152848
       ],
       "inGamePhotoSize": [
         1089,
@@ -82908,7 +82899,7 @@
       ],
       "color": "974eab",
       "editedAt": [
-        1791492222,
+        1796302448,
         1789870119,
         1788530999
       ],
@@ -83061,8 +83052,8 @@
       "id": "L2225",
       "inGameAddress": "?, Catalan Key",
       "inGameCoordinates": [
-        72.36164944949019,
-        -1882.1777527525494
+        79.94413327653228,
+        -1840.4677377685855
       ],
       "inGamePhotoSize": [
         2344,
@@ -83082,7 +83073,7 @@
       ],
       "color": "380f1b",
       "editedAt": [
-        1789869643,
+        1796302481,
         1789869643,
         1788531215
       ],
@@ -111243,8 +111234,8 @@
       "id": "L3008",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        274.23420810638925,
-        156.0835586854431
+        262.57925992099194,
+        166.57298796887892
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -111253,7 +111244,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1790949718,
+        1796313297,
         0,
         0
       ],
@@ -111272,8 +111263,8 @@
       "id": "L3009",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        412.845,
-        406.78999999999996
+        422.5581195601885,
+        382.7026550255
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -111282,7 +111273,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1790949699,
+        1796313288,
         0,
         0
       ],
@@ -111301,8 +111292,8 @@
       "id": "L3010",
       "inGameAddress": "?, Vice-Dale County",
       "inGameCoordinates": [
-        387.345,
-        513.54
+        361.31487183680895,
+        499.1655261088453
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -111311,7 +111302,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1790949694,
+        1796313281,
         0,
         0
       ],
@@ -120254,8 +120245,8 @@
       "id": "L3275",
       "inGameAddress": "?, Millport",
       "inGameCoordinates": [
-        -982.1951840646273,
-        7080.14355219388
+        -887.3867731758133,
+        7026.94159566725
       ],
       "inGamePhotoSize": [
         3840,
@@ -120269,7 +120260,7 @@
       ],
       "color": "2fbc75",
       "editedAt": [
-        1793197770,
+        1796302344,
         1792098061,
         0
       ],
@@ -123585,16 +123576,22 @@
         -5317.487451556018,
         -2977.1547292421637
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
-      "realWorldPhotoSize": null,
+      "realWorldPhotoSize": [
+        1424,
+        589
+      ],
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795518306,
-        0,
-        0
+        1796374753,
+        1796374029,
+        1796374753
       ],
       "confidence": "UNKNOWN",
       "evidence": {
@@ -123614,16 +123611,22 @@
         -5186.964503077643,
         -2899.504558084109
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
-      "realWorldPhotoSize": null,
+      "realWorldPhotoSize": [
+        950,
+        480
+      ],
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795518312,
-        0,
-        0
+        1796374352,
+        1796373931,
+        1796374352
       ],
       "confidence": "UNKNOWN",
       "evidence": {
@@ -123785,8 +123788,8 @@
       "id": "L3384",
       "inGameAddress": "?, Hyde Island",
       "inGameCoordinates": [
-        -2755.8192291066052,
-        8830.570534013692
+        -2790.6040564365903,
+        8815.811192737772
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -123795,7 +123798,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1794734283,
+        1796430857,
         0,
         0
       ],
@@ -124355,8 +124358,8 @@
       "id": "L3401",
       "inGameAddress": "Bridge, Leonida",
       "inGameCoordinates": [
-        -417.049,
-        -2899.338
+        -426.1843966861642,
+        -2890.856030029708
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -124365,7 +124368,7 @@
       "tags": [],
       "color": "0a5e4f",
       "editedAt": [
-        1793365254,
+        1796302380,
         0,
         0
       ],
@@ -129858,15 +129861,18 @@
         -5047.526384554446,
         -3228.828189626615
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795708453,
-        0,
+        1796373888,
+        1796373888,
         0
       ],
       "confidence": "UNKNOWN",
@@ -129887,7 +129893,10 @@
         -5066.294039600478,
         -3202.562165763169
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "333 2nd St, Cedar Key, FL 32625, USA",
       "realWorldCoordinates": [
         29.137464,
@@ -129897,8 +129906,8 @@
       "tags": [],
       "color": "1c8732",
       "editedAt": [
-        1796207933,
-        0,
+        1796373869,
+        1796373869,
         0
       ],
       "confidence": "UNKNOWN",
@@ -130303,15 +130312,18 @@
         -5293.232880439235,
         -3065.2933058361746
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1796159307,
-        0,
+        1796374117,
+        1796374117,
         0
       ],
       "confidence": "UNKNOWN",
@@ -130332,15 +130344,18 @@
         -5184.332106870325,
         -3073.1947450524517
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795518247,
-        0,
+        1796373918,
+        1796373918,
         0
       ],
       "confidence": "UNKNOWN",
@@ -136923,17 +136938,17 @@
         -82.279428
       ],
       "realWorldPhotoSize": [
-        1179,
-        712
+        1264,
+        880
       ],
       "tags": [
         "#landmark"
       ],
       "color": "031ea8",
       "editedAt": [
-        1795889875,
+        1796370820,
         1795690105,
-        1795690415
+        1796370820
       ],
       "confidence": "SUPPORTED",
       "evidence": {
@@ -137099,15 +137114,21 @@
         3840,
         2160
       ],
-      "realWorldAddress": "",
-      "realWorldCoordinates": null,
-      "realWorldPhotoSize": null,
+      "realWorldAddress": "15051 Frank Jarrell Rd, Clermont, FL 34714, USA",
+      "realWorldCoordinates": [
+        28.4234282,
+        -81.705557
+      ],
+      "realWorldPhotoSize": [
+        1599,
+        765
+      ],
       "tags": [],
-      "color": "ae4b23",
+      "color": "8d7f89",
       "editedAt": [
-        1795888057,
+        1796309832,
         1795467208,
-        0
+        1796309567
       ],
       "confidence": "SUPPORTED",
       "evidence": {
@@ -157340,15 +157361,18 @@
         -4856.897,
         -3336.258
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795708525,
-        0,
+        1796373836,
+        1796373836,
         0
       ],
       "confidence": "UNKNOWN",
@@ -157622,15 +157646,18 @@
         -4882.022,
         -3270.383
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795708616,
-        0,
+        1796373849,
+        1796373849,
         0
       ],
       "confidence": "UNKNOWN",
@@ -159652,15 +159679,18 @@
         -4973.032,
         -3256.458
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "a20506",
       "editedAt": [
-        1795708881.21658,
-        0,
+        1796373858,
+        1796373858,
         0
       ],
       "confidence": "UNKNOWN",
@@ -159803,15 +159833,18 @@
         -5229.686,
         -3070.385
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795708990,
-        0,
+        1796374081,
+        1796374081,
         0
       ],
       "confidence": "UNKNOWN",
@@ -159832,16 +159865,25 @@
         -5263.061,
         -3072.76
       ],
-      "inGamePhotoSize": null,
-      "realWorldAddress": "",
-      "realWorldCoordinates": null,
-      "realWorldPhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
+      "realWorldAddress": "391 Market St, Apalachicola, FL 32320, USA",
+      "realWorldCoordinates": [
+        29.7328912,
+        -84.9920197
+      ],
+      "realWorldPhotoSize": [
+        710,
+        369
+      ],
       "tags": [],
-      "color": "2fbc75",
+      "color": "6382a6",
       "editedAt": [
-        1795708997,
-        0,
-        0
+        1796383922,
+        1796374110,
+        1796379337
       ],
       "confidence": "UNKNOWN",
       "evidence": {
@@ -159899,15 +159941,18 @@
         -5322.436,
         -3034.885
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795709007,
-        0,
+        1796374049,
+        1796374049,
         0
       ],
       "confidence": "UNKNOWN",
@@ -160073,16 +160118,25 @@
         -5283.421,
         -2969.706
       ],
-      "inGamePhotoSize": null,
-      "realWorldAddress": "",
-      "realWorldCoordinates": null,
-      "realWorldPhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
+      "realWorldAddress": "125 Water St, Apalachicola, FL 32320, USA",
+      "realWorldCoordinates": [
+        29.7273313,
+        -84.9821197
+      ],
+      "realWorldPhotoSize": [
+        1339,
+        732
+      ],
       "tags": [],
-      "color": "2fbc75",
+      "color": "5d303c",
       "editedAt": [
-        1795709017,
-        0,
-        0
+        1796384008,
+        1796374006,
+        1796378821
       ],
       "confidence": "UNKNOWN",
       "evidence": {
@@ -160178,7 +160232,10 @@
         -5210.59,
         -2924.541
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
@@ -160187,8 +160244,8 @@
       ],
       "color": "2fbc75",
       "editedAt": [
-        1796180840,
-        0,
+        1796373981,
+        1796373981,
         0
       ],
       "confidence": "UNKNOWN",
@@ -160578,15 +160635,18 @@
         -5027.105,
         -3234.015036081123
       ],
-      "inGamePhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795710069,
-        0,
+        1796373881,
+        1796373881,
         0
       ],
       "confidence": "UNKNOWN",
@@ -162357,8 +162417,8 @@
       "id": "L4661",
       "inGameAddress": "?, Watson Bay",
       "inGameCoordinates": [
-        -5181.042,
-        -2965.637487328301
+        -5039.463703198721,
+        -2996.93951620939
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -162367,7 +162427,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795788676,
+        1796302220,
         0,
         0
       ],
@@ -162386,8 +162446,8 @@
       "id": "L4662",
       "inGameAddress": "?, Watson Bay",
       "inGameCoordinates": [
-        -5158.276173099245,
-        -2918.587480702264
+        -5067.800707482158,
+        -2860.9053138452828
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
@@ -162396,7 +162456,7 @@
       "tags": [],
       "color": "2fbc75",
       "editedAt": [
-        1795788682,
+        1796302237,
         0,
         0
       ],
@@ -166180,8 +166240,8 @@
       "id": "L4792",
       "inGameAddress": "Rushwood Logging, Millport",
       "inGameCoordinates": [
-        -730.925,
-        6560.089
+        -763.8229979760338,
+        6511.673366913351
       ],
       "inGamePhotoSize": [
         3840,
@@ -166193,7 +166253,7 @@
       "tags": [],
       "color": "3b6593",
       "editedAt": [
-        1795873204,
+        1796302327,
         1795873104,
         0
       ],
@@ -172378,16 +172438,25 @@
         -5246.703818056432,
         -3029.653206865151
       ],
-      "inGamePhotoSize": null,
-      "realWorldAddress": "",
-      "realWorldCoordinates": null,
-      "realWorldPhotoSize": null,
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
+      "realWorldAddress": "391 Market St, Apalachicola, FL 32320, USA",
+      "realWorldCoordinates": [
+        29.7328912,
+        -84.9920197
+      ],
+      "realWorldPhotoSize": [
+        1268,
+        668
+      ],
       "tags": [],
-      "color": "2fbc75",
+      "color": "6382a6",
       "editedAt": [
-        1795956709,
-        0,
-        0
+        1796383887,
+        1796374039,
+        1796379380
       ],
       "confidence": "UNKNOWN",
       "evidence": {
@@ -180459,19 +180528,19 @@
     },
     {
       "id": "L5273",
-      "inGameAddress": "",
+      "inGameAddress": "?, Big Pine",
       "inGameCoordinates": [
-        -5120.076,
-        -1831.389
+        -5148.0765,
+        -1803.6390000000001
       ],
       "inGamePhotoSize": null,
       "realWorldAddress": "",
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
-      "color": "a20506",
+      "color": "2fbc75",
       "editedAt": [
-        1796238533.3218899,
+        1796431960,
         0,
         0
       ],
@@ -183275,7 +183344,7 @@
     },
     {
       "id": "L5370",
-      "inGameAddress": "",
+      "inGameAddress": "?, Lummox County",
       "inGameCoordinates": [
         -2521.229,
         7939.325
@@ -183285,9 +183354,9 @@
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
-      "color": "a20506",
+      "color": "2fbc75",
       "editedAt": [
-        1796238985.365989,
+        1796327797,
         0,
         0
       ],
@@ -183304,7 +183373,7 @@
     },
     {
       "id": "L5371",
-      "inGameAddress": "",
+      "inGameAddress": "?, Lummox County",
       "inGameCoordinates": [
         -2421.729,
         7927.825
@@ -183314,9 +183383,9 @@
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
-      "color": "a20506",
+      "color": "2fbc75",
       "editedAt": [
-        1796238987.9542694,
+        1796327803,
         0,
         0
       ],
@@ -184261,7 +184330,7 @@
     },
     {
       "id": "L5404",
-      "inGameAddress": "",
+      "inGameAddress": "?, Lummox County",
       "inGameCoordinates": [
         -1250.816,
         7630.881
@@ -184271,9 +184340,9 @@
       "realWorldCoordinates": null,
       "realWorldPhotoSize": null,
       "tags": [],
-      "color": "a20506",
+      "color": "2fbc75",
       "editedAt": [
-        1796239106.8652322,
+        1796302364,
         0,
         0
       ],
@@ -193570,6 +193639,562 @@
       "color": "2fbc75",
       "editedAt": [
         1796299788,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5724",
+      "inGameAddress": "?, Watson Bay",
+      "inGameCoordinates": [
+        -4943.228,
+        -3181.617
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796302091,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5725",
+      "inGameAddress": "?, Watson Bay",
+      "inGameCoordinates": [
+        -4805.371,
+        -3194.486
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796302102,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5726",
+      "inGameAddress": "?, Watson Bay",
+      "inGameCoordinates": [
+        -4561.036148980243,
+        -3153.0578510197574
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796302112,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5727",
+      "inGameAddress": "?, Watson Bay",
+      "inGameCoordinates": [
+        -5052.64245314665,
+        -2964.119452759489
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796302250,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5728",
+      "inGameAddress": "?, Watson Bay",
+      "inGameCoordinates": [
+        -5014.871,
+        -2938.499
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796302261,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5729",
+      "inGameAddress": "?, Waxman Island",
+      "inGameCoordinates": [
+        210.929,
+        532.078
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796313277,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5730",
+      "inGameAddress": "?, Kelly County",
+      "inGameCoordinates": [
+        -3744.528,
+        2959.71
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796327517,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5731",
+      "inGameAddress": "?, Wild Hog Point",
+      "inGameCoordinates": [
+        -7601.096,
+        3432.671
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796399412,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5732",
+      "inGameAddress": "?, Wild Hog Point",
+      "inGameCoordinates": [
+        -7612.846,
+        3427.296
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796399422,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5733",
+      "inGameAddress": "Belpoint Ranger Station, Belpoint",
+      "inGameCoordinates": [
+        -7965.459999999999,
+        -486.71299999999997
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "78b115",
+      "editedAt": [
+        1796423413,
+        0,
+        0
+      ],
+      "confidence": "SUPPORTED",
+      "evidence": {
+        "name": "KNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5734",
+      "inGameAddress": "?, Belpoint",
+      "inGameCoordinates": [
+        -7964.709999999999,
+        -515.588
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796423383,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5735",
+      "inGameAddress": "?, Belpoint",
+      "inGameCoordinates": [
+        -8008.96,
+        -522.713
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796423377,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5736",
+      "inGameAddress": "The Grand Turkey of Capri, Capri",
+      "inGameCoordinates": [
+        -6631.102577429701,
+        395.0250210039549
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [
+        "#sculpture"
+      ],
+      "color": "82a3a2",
+      "editedAt": [
+        1796424604,
+        0,
+        0
+      ],
+      "confidence": "SUPPORTED",
+      "evidence": {
+        "name": "KNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5737",
+      "inGameAddress": "Silver Swan Restaurant, Bayview Ave, Capri",
+      "inGameCoordinates": [
+        -6631.102401566343,
+        258.02802100395496
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "7ea378",
+      "editedAt": [
+        1796424750,
+        0,
+        0
+      ],
+      "confidence": "SUPPORTED",
+      "evidence": {
+        "name": "KNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5738",
+      "inGameAddress": "Cole & SImmons Law Office, Bayview Ave, Capri",
+      "inGameCoordinates": [
+        -6637.405288714851,
+        255.2084435742536
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "3010aa",
+      "editedAt": [
+        1796424780,
+        0,
+        0
+      ],
+      "confidence": "SUPPORTED",
+      "evidence": {
+        "name": "KNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5739",
+      "inGameAddress": "?, Mariana County",
+      "inGameCoordinates": [
+        -4930.926,
+        -2521.356
+      ],
+      "inGamePhotoSize": [
+        3840,
+        2160
+      ],
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796428531,
+        1796428531,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5740",
+      "inGameAddress": "?, Belpoint",
+      "inGameCoordinates": [
+        -8777.731315081472,
+        505.0162328804205
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796429890,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5741",
+      "inGameAddress": "?, Hyde Island",
+      "inGameCoordinates": [
+        -2543.831767421419,
+        9076.34042891831
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796430850,
+        0,
+        0
+      ],
+      "confidence": "UNKNOWN",
+      "evidence": {
+        "name": "UNKNOWN",
+        "placement": "APPROXIMATE",
+        "tagSignals": {
+          "levelTags": [],
+          "unconfirmed": false,
+          "demolished": false
+        }
+      }
+    },
+    {
+      "id": "L5742",
+      "inGameAddress": "?, Belville",
+      "inGameCoordinates": [
+        -2080.354,
+        3015.502
+      ],
+      "inGamePhotoSize": null,
+      "realWorldAddress": "",
+      "realWorldCoordinates": null,
+      "realWorldPhotoSize": null,
+      "tags": [],
+      "color": "2fbc75",
+      "editedAt": [
+        1796459675,
         0,
         0
       ],
