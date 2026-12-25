@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T07:15:30.502Z",
+  "updatedAt": "2026-12-25T07:16:37.191Z",
   "source": "rolux/gtadb.org",
-  "upstreamRevision": "59f425b009c435ed146e2932607be600863caf72",
-  "sha256": "5765ad8f494b78b230ba8b78bdabb32303784c1348cccb4654033540831e73cb",
-  "records": 7273,
-  "positioned": 7165,
-  "unpositioned": 108,
+  "upstreamRevision": "b0bf84bfd9f77da9be665712249f40a4d614d99f",
+  "sha256": "81dd4b084d0ff5d176fac36a0bad2974a6464b45370a72552786e4ec4783a676",
+  "records": 7486,
+  "positioned": 7377,
+  "unpositioned": 109,
   "license": "CC BY 4.0",
   "sourceUrl": "https://map.gtadb.org"
 }
